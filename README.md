@@ -37,7 +37,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 Quick Start
 # 1. Extract the archive
-tar -xzf pydex-app.tar.gz
+run: tar -xzf pydex-app.tar.gz
 cd pydex-app
 
 download the pydex-app.tar.gz file 
