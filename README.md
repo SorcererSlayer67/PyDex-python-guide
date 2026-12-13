@@ -23,18 +23,46 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 
 Quick Start
-# 1. Extract the archive
-download the pydex-app.tar.gz file 
+# How to Install and Run PyDex
 
-run: tar -xzf pydex-app.tar.gz
-then run:
+### 1. Download and Extract
+
+1. Download `pydex-app.tar.gz`.
+2. Open a terminal in the folder where you downloaded it.
+3. Run:
+
+```bash
+tar -xzf pydex-app.tar.gz
+```
+
+4. Enter the extracted project folder:
+
+```bash
 cd pydex-app
+```
 
-# 2. Install dependencies
+### 2. Install Dependencies
+
+Make sure you have Node.js and npm installed.
+
+Run:
+
+```bash
 npm install
+```
 
-# 3. Run development server
+### 3. Start PyDex
+
+Run:
+
+```bash
 npm run dev
+```
 
-Then open http://localhost:3000 in a browser.
+### 4. Open PyDex
 
+Open your browser and visit:
+
+http://localhost:3000
+
+**Note:** Keep the terminal open while using PyDex. Press `Ctrl + C` in the
