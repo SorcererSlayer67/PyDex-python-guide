@@ -40,6 +40,8 @@ Quick Start
 tar -xzf pydex-app.tar.gz
 cd pydex-app
 
+download the pydex-app.tar.gz file 
+
 # 2. Install dependencies
 npm install
 
