@@ -24,11 +24,11 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 Quick Start
 # 1. Extract the archive
+download the pydex-app.tar.gz file 
+
 run: tar -xzf pydex-app.tar.gz
 then run:
 cd pydex-app
-
-download the pydex-app.tar.gz file 
 
 # 2. Install dependencies
 npm install
